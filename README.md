@@ -1,6 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Workout Planner 💪
 
-## Getting Started
+A modern, mobile-first web application designed to help you create, manage, and track your weekly workout routines effortlessly. Built with **Next.js 16**, **TypeScript**, and **Tailwind CSS v4**.
+
+![Project Status](https://img.shields.io/badge/status-active-success.svg)
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+
+## 🚀 Features
+
+- **Weekly Schedule**: Visual 7-day grid to plan your workouts.
+- **Progress Tracking**: Real-time stats dashboard showing weekly goals, completed workouts, and overall progress.
+- **Smart Persistence**: Your data is automatically saved to your browser's local storage—no login required.
+- **Responsive Design**: Mobile-optimized layout that adapts seamlessly to desktop views.
+- **Interactive UI**: Smooth animations, hover effects, and clean modal interactions using `shadcn/ui` components.
+- **Category Management**: Tag workouts as Strength, Cardio, Mobility, or Custom.
+
+## 🛠️ Tech Stack
+
+- **Framework**: [Next.js 16](https://nextjs.org/) (App Router)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
+- **UI Components**: [shadcn/ui](https://ui.shadcn.com/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **State Management**: React Hooks + LocalStorage API
+
+## 📂 Project Structure
+
+```bash
+src/
+├── app/              # Next.js App Router pages
+│   ├── layout.tsx    # Root layout
+│   └── page.tsx      # Main Dashboard & Planner view
+├── components/       # React UI components
+│   ├── ui/           # Reusable shadcn/ui primitives (Button, Card, Dialog, etc.)
+│   ├── AddWorkoutModal.tsx
+│   ├── StatsCard.tsx
+│   └── WorkoutCard.tsx
+├── hooks/            # Custom hooks
+│   └── useWorkouts.ts # Core logic for state & storage
+├── lib/              # Utilities
+│   └── storage.ts    # LocalStorage helper functions
+└── types/            # TypeScript interfaces
+```
+
+## 🏁 Getting Started
 
 First, run the development server:
 
@@ -10,27 +52,18 @@ npm run dev
 yarn dev
 # or
 pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📦 Deployment
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+This project is optimized for deployment on [Vercel](https://vercel.com).
 
-## Learn More
+1. Push your code to a GitHub repository.
+2. Import the project into Vercel.
+3. Deploy! (No additional configuration required).
 
-To learn more about Next.js, take a look at the following resources:
+## 📄 License
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is licensed under the MIT License - see the LICENSE file for details.
